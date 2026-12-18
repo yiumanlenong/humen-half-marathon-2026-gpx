@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Muse" xmlns="http://www.topografix.com/GPX/1/1">
-  <metadata><name>2026虎门半程马拉松</name><desc>2026-12-18 用户在佳明网页版手绘版（course_id 3298268），按官方路线图形状绘制。总长 20.553 km（官方21.0975 km），684 点，补给点已删除，由用户手动添加中。</desc></metadata>
+  <metadata><name>2026虎门半程马拉松</name><desc>2026-12-18 用户在佳明网页版手绘最终版（course_id 3298268），按官方路线图形状绘制，含用户手动标记的7个补给点。总长 20.553 km（官方21.0975 km，短约0.54 km），684 点。补给点为手动标记，沿轨迹位置与官方公里数偏差都在约350 m以内，误差不大；比赛以现场标记为准。</desc></metadata>
+  <wpt lat="22.810720" lon="113.666138"><name>5km补给点</name><desc>用户手动标记，沿轨迹约5.35 km（官方5 km处，偏差约349 m）</desc><type>GENERIC</type></wpt>
+  <wpt lat="22.801332" lon="113.647543"><name>7.5km补给点</name><desc>用户手动标记，沿轨迹约7.59 km（官方7.5 km处，偏差约94 m）</desc><type>GENERIC</type></wpt>
+  <wpt lat="22.793355" lon="113.634559"><name>10km补给点</name><desc>用户手动标记，沿轨迹约9.81 km（官方10 km处，偏差约186 m）</desc><type>GENERIC</type></wpt>
+  <wpt lat="22.786929" lon="113.655876"><name>12.5km补给点</name><desc>用户手动标记，沿轨迹约12.19 km（官方12.5 km处，偏差约309 m）</desc><type>GENERIC</type></wpt>
+  <wpt lat="22.799520" lon="113.668970"><name>15km补给点</name><desc>用户手动标记，沿轨迹约14.83 km（官方15 km处，偏差约170 m）</desc><type>GENERIC</type></wpt>
+  <wpt lat="22.810827" lon="113.665729"><name>17.5km补给点</name><desc>用户手动标记，沿轨迹约17.16 km（官方17.5 km处，偏差约341 m）</desc><type>GENERIC</type></wpt>
+  <wpt lat="22.822356" lon="113.687739"><name>20km补给点</name><desc>用户手动标记，沿轨迹约19.76 km（官方20 km处，偏差约237 m）</desc><type>GENERIC</type></wpt>
   <trk><name>2026虎门半程马拉松</name><trkseg>
     <trkpt lat="22.821352" lon="113.692166"/>
     <trkpt lat="22.821051" lon="113.692201"/>
