@@ -22,7 +22,7 @@
 ## 使用方法
 
 - 下载 `2026-humen-half-marathon.gpx`，导入 Garmin Connect（网页 / App）、高驰、颂拓等支持 GPX 路线的平台或手表，即可跟随导航跑。
-- 佳明用户也可以直接在 Garmin Connect 打开这条公开路线「2026虎门半马」：https://connect.garmin.cn/modern/course/3298268（已设为公开，可直接查看、下载或发送到手表）
+- 佳明用户也可以直接在 Garmin Connect 打开这条公开路线「2026虎门半程马拉松」：https://connect.garmin.cn/modern/course/3298268（已设为公开，可直接查看、下载或发送到手表）
 
 ## 来源与说明
 
