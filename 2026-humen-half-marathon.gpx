@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Muse" xmlns="http://www.topografix.com/GPX/1/1">
-  <metadata><name>2026虎门半马</name><desc>2026-12-18 用户在佳明网页版手绘版（course_id 3298268），按官方路线图形状绘制。总长 20.553 km（官方21.0975 km），684 点，7 个普通补给点按轨迹距离定位（5/7.5/10/12.5/15/17.5/20 km，未标能量胶；2.5 km医疗站未标）。</desc></metadata>
+  <metadata><name>2026虎门半程马拉松</name><desc>2026-12-18 用户在佳明网页版手绘版（course_id 3298268），按官方路线图形状绘制。总长 20.553 km（官方21.0975 km），684 点，7 个普通补给点按轨迹距离定位（5/7.5/10/12.5/15/17.5/20 km，未标能量胶；2.5 km医疗站未标）。</desc></metadata>
   <wpt lat="22.812121" lon="113.669092"><name>5km 补给点</name><type>WATER</type><desc>5km 补给点</desc></wpt>
   <wpt lat="22.801984" lon="113.648147"><name>7.5km 补给点</name><type>WATER</type><desc>7.5km 补给点</desc></wpt>
   <wpt lat="22.792727" lon="113.636165"><name>10km 补给点</name><type>WATER</type><desc>10km 补给点</desc></wpt>
@@ -8,7 +8,7 @@
   <wpt lat="22.800921" lon="113.669360"><name>15km 补给点</name><type>WATER</type><desc>15km 补给点</desc></wpt>
   <wpt lat="22.811899" lon="113.668673"><name>17.5km 补给点</name><type>WATER</type><desc>17.5km 补给点</desc></wpt>
   <wpt lat="22.823266" lon="113.689660"><name>20km 补给点</name><type>WATER</type><desc>20km 补给点</desc></wpt>
-  <trk><name>2026虎门半马</name><trkseg>
+  <trk><name>2026虎门半程马拉松</name><trkseg>
     <trkpt lat="22.821352" lon="113.692166"/>
     <trkpt lat="22.821051" lon="113.692201"/>
     <trkpt lat="22.820749" lon="113.692235"/>
